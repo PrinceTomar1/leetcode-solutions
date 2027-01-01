@@ -1,5 +1,25 @@
 {
  "problems": {
+  "3sum": {
+   "difficulty": "Medium",
+   "id": "15",
+   "tags": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+   ],
+   "title": "3Sum"
+  },
+  "4sum": {
+   "difficulty": "Medium",
+   "id": "18",
+   "tags": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+   ],
+   "title": "4Sum"
+  },
   "add-binary": {
    "difficulty": "Medium",
    "id": "67",
@@ -11,6 +31,110 @@
    ],
    "title": "Add Binary"
   },
+  "add-two-numbers": {
+   "difficulty": "Medium",
+   "id": "2",
+   "tags": [
+    "Linked List",
+    "Math",
+    "Recursion"
+   ],
+   "title": "Add Two Numbers"
+  },
+  "balanced-binary-tree": {
+   "difficulty": "Easy",
+   "id": "110",
+   "tags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+   ],
+   "title": "Balanced Binary Tree"
+  },
+  "best-time-to-buy-and-sell-stock": {
+   "difficulty": "Easy",
+   "id": "121",
+   "tags": [
+    "Array",
+    "Dynamic Programming"
+   ],
+   "title": "Best Time to Buy and Sell Stock"
+  },
+  "binary-search": {
+   "difficulty": "Easy",
+   "id": "704",
+   "tags": [
+    "Array",
+    "Binary Search"
+   ],
+   "title": "Binary Search"
+  },
+  "binary-tree-inorder-traversal": {
+   "difficulty": "Easy",
+   "id": "94",
+   "tags": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+   ],
+   "title": "Binary Tree Inorder Traversal"
+  },
+  "binary-tree-level-order-traversal": {
+   "difficulty": "Medium",
+   "id": "102",
+   "tags": [
+    "Tree",
+    "Breadth-First Search",
+    "Binary Tree"
+   ],
+   "title": "Binary Tree Level Order Traversal"
+  },
+  "binary-tree-maximum-path-sum": {
+   "difficulty": "Hard",
+   "id": "124",
+   "tags": [
+    "Dynamic Programming",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree",
+    "DP on Trees"
+   ],
+   "title": "Binary Tree Maximum Path Sum"
+  },
+  "binary-tree-postorder-traversal": {
+   "difficulty": "Easy",
+   "id": "145",
+   "tags": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+   ],
+   "title": "Binary Tree Postorder Traversal"
+  },
+  "binary-tree-preorder-traversal": {
+   "difficulty": "Easy",
+   "id": "144",
+   "tags": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+   ],
+   "title": "Binary Tree Preorder Traversal"
+  },
+  "binary-tree-right-side-view": {
+   "difficulty": "Medium",
+   "id": "199",
+   "tags": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+   ],
+   "title": "Binary Tree Right Side View"
+  },
   "burst-balloons": {
    "difficulty": "Hard",
    "id": "312",
@@ -19,6 +143,23 @@
     "Dynamic Programming"
    ],
    "title": "Burst Balloons"
+  },
+  "can-place-flowers": {
+   "difficulty": "Easy",
+   "id": "605",
+   "tags": [
+    "Array",
+    "Greedy"
+   ],
+   "title": "Can Place Flowers"
+  },
+  "check-if-array-is-sorted-and-rotated": {
+   "difficulty": "Easy",
+   "id": "1752",
+   "tags": [
+    "Array"
+   ],
+   "title": "Check if Array Is Sorted and Rotated"
   },
   "climbing-stairs": {
    "difficulty": "Easy",
@@ -60,6 +201,15 @@
    ],
    "title": "Combination Sum II"
   },
+  "construct-uniform-parity-array-i": {
+   "difficulty": "Easy",
+   "id": "3875",
+   "tags": [
+    "Array",
+    "Math"
+   ],
+   "title": "Construct Uniform Parity Array I"
+  },
   "container-with-most-water": {
    "difficulty": "Medium",
    "id": "11",
@@ -79,6 +229,14 @@
     "Sorting"
    ],
    "title": "Contains Duplicate"
+  },
+  "count-commas-in-range": {
+   "difficulty": "Easy",
+   "id": "3870",
+   "tags": [
+    "Math"
+   ],
+   "title": "Count Commas in Range"
   },
   "count-commas-in-range-ii": {
    "difficulty": "Medium",
@@ -130,6 +288,25 @@
    ],
    "title": "Decode String"
   },
+  "defanging-an-ip-address": {
+   "difficulty": "Easy",
+   "id": "1108",
+   "tags": [
+    "String"
+   ],
+   "title": "Defanging an IP Address"
+  },
+  "diameter-of-binary-tree": {
+   "difficulty": "Easy",
+   "id": "543",
+   "tags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree",
+    "DP on Trees"
+   ],
+   "title": "Diameter of Binary Tree"
+  },
   "edit-distance": {
    "difficulty": "Medium",
    "id": "72",
@@ -139,6 +316,25 @@
    ],
    "title": "Edit Distance"
   },
+  "find-all-anagrams-in-a-string": {
+   "difficulty": "Medium",
+   "id": "438",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+   ],
+   "title": "Find All Anagrams in a String"
+  },
+  "find-first-and-last-position-of-element-in-sorted-array": {
+   "difficulty": "Medium",
+   "id": "34",
+   "tags": [
+    "Array",
+    "Binary Search"
+   ],
+   "title": "Find First and Last Position of Element in Sorted Array"
+  },
   "find-minimum-in-rotated-sorted-array": {
    "difficulty": "Medium",
    "id": "153",
@@ -147,6 +343,15 @@
     "Binary Search"
    ],
    "title": "Find Minimum in Rotated Sorted Array"
+  },
+  "find-numbers-with-even-number-of-digits": {
+   "difficulty": "Easy",
+   "id": "1295",
+   "tags": [
+    "Array",
+    "Math"
+   ],
+   "title": "Find Numbers with Even Number of Digits"
   },
   "find-peak-element": {
    "difficulty": "Medium",
@@ -165,6 +370,17 @@
     "Prefix Sum"
    ],
    "title": "Find Pivot Index"
+  },
+  "find-the-difference": {
+   "difficulty": "Easy",
+   "id": "389",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Bit Manipulation",
+    "Sorting"
+   ],
+   "title": "Find the Difference"
   },
   "find-the-duplicate-number": {
    "difficulty": "Medium",
@@ -311,6 +527,15 @@
    ],
    "title": "Isomorphic Strings"
   },
+  "jewels-and-stones": {
+   "difficulty": "Easy",
+   "id": "771",
+   "tags": [
+    "Hash Table",
+    "String"
+   ],
+   "title": "Jewels and Stones"
+  },
   "jump-game": {
    "difficulty": "Medium",
    "id": "55",
@@ -329,6 +554,27 @@
    ],
    "title": "Kids With the Greatest Number of Candies"
   },
+  "koko-eating-bananas": {
+   "difficulty": "Medium",
+   "id": "875",
+   "tags": [
+    "Array",
+    "Binary Search"
+   ],
+   "title": "Koko Eating Bananas"
+  },
+  "kth-largest-element-in-an-array": {
+   "difficulty": "Medium",
+   "id": "215",
+   "tags": [
+    "Array",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Quickselect"
+   ],
+   "title": "Kth Largest Element in an Array"
+  },
   "length-of-last-word": {
    "difficulty": "Easy",
    "id": "58",
@@ -346,6 +592,27 @@
     "Backtracking"
    ],
    "title": "Letter Combinations of a Phone Number"
+  },
+  "linked-list-cycle": {
+   "difficulty": "Easy",
+   "id": "141",
+   "tags": [
+    "Hash Table",
+    "Linked List",
+    "Two Pointers",
+    "Floyd's Cycle Finding Algorithm"
+   ],
+   "title": "Linked List Cycle"
+  },
+  "longest-consecutive-sequence": {
+   "difficulty": "Medium",
+   "id": "128",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Union-Find"
+   ],
+   "title": "Longest Consecutive Sequence"
   },
   "longest-palindromic-substring": {
    "difficulty": "Medium",
@@ -368,6 +635,39 @@
    ],
    "title": "Longest Substring Without Repeating Characters"
   },
+  "majority-element": {
+   "difficulty": "Easy",
+   "id": "169",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Counting",
+    "Boyer\u2013Moore Majority Vote Algorithm"
+   ],
+   "title": "Majority Element"
+  },
+  "majority-element-ii": {
+   "difficulty": "Medium",
+   "id": "229",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Sorting",
+    "Counting",
+    "Boyer\u2013Moore Majority Vote Algorithm"
+   ],
+   "title": "Majority Element II"
+  },
+  "max-consecutive-ones": {
+   "difficulty": "Easy",
+   "id": "485",
+   "tags": [
+    "Array"
+   ],
+   "title": "Max Consecutive Ones"
+  },
   "maximal-rectangle": {
    "difficulty": "Hard",
    "id": "85",
@@ -379,6 +679,28 @@
     "Monotonic Stack"
    ],
    "title": "Maximal Rectangle"
+  },
+  "maximum-depth-of-binary-tree": {
+   "difficulty": "Easy",
+   "id": "104",
+   "tags": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+   ],
+   "title": "Maximum Depth of Binary Tree"
+  },
+  "maximum-number-of-non-overlapping-palindrome-substrings": {
+   "difficulty": "Hard",
+   "id": "2472",
+   "tags": [
+    "Two Pointers",
+    "String",
+    "Dynamic Programming",
+    "Greedy"
+   ],
+   "title": "Maximum Number of Non-overlapping Palindrome Substrings"
   },
   "maximum-number-of-non-overlapping-substrings": {
    "difficulty": "Hard",
@@ -411,6 +733,44 @@
     "Dynamic Programming"
    ],
    "title": "Maximum Subarray"
+  },
+  "maximum-sum-of-m-non-overlapping-subarrays-i": {
+   "difficulty": "Hard",
+   "id": "3956",
+   "tags": [
+    "Array",
+    "Binary Search",
+    "Dynamic Programming",
+    "Queue",
+    "Sliding Window",
+    "Prefix Sum",
+    "Monotonic Queue"
+   ],
+   "title": "Maximum Sum of M Non-Overlapping Subarrays I"
+  },
+  "maximum-sum-of-m-non-overlapping-subarrays-ii": {
+   "difficulty": "Hard",
+   "id": "3957",
+   "tags": [
+    "Array",
+    "Binary Search",
+    "Dynamic Programming",
+    "Queue",
+    "Sliding Window",
+    "Prefix Sum",
+    "Monotonic Queue"
+   ],
+   "title": "Maximum Sum of M Non-Overlapping Subarrays II"
+  },
+  "median-of-two-sorted-arrays": {
+   "difficulty": "Hard",
+   "id": "4",
+   "tags": [
+    "Array",
+    "Binary Search",
+    "Divide and Conquer"
+   ],
+   "title": "Median of Two Sorted Arrays"
   },
   "merge-k-sorted-lists": {
    "difficulty": "Hard",
@@ -455,6 +815,15 @@
    ],
    "title": "Minimum Moves to Clean the Classroom"
   },
+  "minimum-number-of-days-to-make-m-bouquets": {
+   "difficulty": "Medium",
+   "id": "1482",
+   "tags": [
+    "Array",
+    "Binary Search"
+   ],
+   "title": "Minimum Number of Days to Make m Bouquets"
+  },
   "minimum-number-of-refueling-stops": {
    "difficulty": "Hard",
    "id": "871",
@@ -495,6 +864,78 @@
     "Sorting"
    ],
    "title": "Minimum Swaps to Sort by Digit Sum"
+  },
+  "missing-number": {
+   "difficulty": "Easy",
+   "id": "268",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Binary Search",
+    "Bit Manipulation",
+    "Sorting"
+   ],
+   "title": "Missing Number"
+  },
+  "move-zeroes": {
+   "difficulty": "Easy",
+   "id": "283",
+   "tags": [
+    "Array",
+    "Two Pointers"
+   ],
+   "title": "Move Zeroes"
+  },
+  "n-queens": {
+   "difficulty": "Hard",
+   "id": "51",
+   "tags": [
+    "Array",
+    "Backtracking",
+    "Algorithm X"
+   ],
+   "title": "N-Queens"
+  },
+  "next-permutation": {
+   "difficulty": "Medium",
+   "id": "31",
+   "tags": [
+    "Array",
+    "Two Pointers"
+   ],
+   "title": "Next Permutation"
+  },
+  "number-of-good-pairs": {
+   "difficulty": "Easy",
+   "id": "1512",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Counting"
+   ],
+   "title": "Number of Good Pairs"
+  },
+  "number-of-islands": {
+   "difficulty": "Medium",
+   "id": "200",
+   "tags": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Matrix"
+   ],
+   "title": "Number of Islands"
+  },
+  "palindrome-number": {
+   "difficulty": "Easy",
+   "id": "9",
+   "tags": [
+    "Math"
+   ],
+   "title": "Palindrome Number"
   },
   "partition-equal-subset-sum": {
    "difficulty": "Medium",
@@ -564,6 +1005,15 @@
    ],
    "title": "Regular Expression Matching"
   },
+  "remove-duplicates-from-sorted-array": {
+   "difficulty": "Easy",
+   "id": "26",
+   "tags": [
+    "Array",
+    "Two Pointers"
+   ],
+   "title": "Remove Duplicates from Sorted Array"
+  },
   "reverse-integer": {
    "difficulty": "Medium",
    "id": "7",
@@ -590,6 +1040,85 @@
    ],
    "title": "Richest Customer Wealth"
   },
+  "roman-to-integer": {
+   "difficulty": "Easy",
+   "id": "13",
+   "tags": [
+    "Hash Table",
+    "Math",
+    "String"
+   ],
+   "title": "Roman to Integer"
+  },
+  "rotate-array": {
+   "difficulty": "Medium",
+   "id": "189",
+   "tags": [
+    "Array",
+    "Math",
+    "Two Pointers"
+   ],
+   "title": "Rotate Array"
+  },
+  "rotate-image": {
+   "difficulty": "Medium",
+   "id": "48",
+   "tags": [
+    "Array",
+    "Math",
+    "Matrix"
+   ],
+   "title": "Rotate Image"
+  },
+  "rotting-oranges": {
+   "difficulty": "Medium",
+   "id": "994",
+   "tags": [
+    "Array",
+    "Breadth-First Search",
+    "Matrix"
+   ],
+   "title": "Rotting Oranges"
+  },
+  "running-sum-of-1d-array": {
+   "difficulty": "Easy",
+   "id": "1480",
+   "tags": [
+    "Array",
+    "Prefix Sum"
+   ],
+   "title": "Running Sum of 1d Array"
+  },
+  "same-tree": {
+   "difficulty": "Easy",
+   "id": "100",
+   "tags": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+   ],
+   "title": "Same Tree"
+  },
+  "search-insert-position": {
+   "difficulty": "Easy",
+   "id": "35",
+   "tags": [
+    "Array",
+    "Binary Search"
+   ],
+   "title": "Search Insert Position"
+  },
+  "set-matrix-zeroes": {
+   "difficulty": "Medium",
+   "id": "73",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Matrix"
+   ],
+   "title": "Set Matrix Zeroes"
+  },
   "shuffle-the-array": {
    "difficulty": "Easy",
    "id": "1470",
@@ -597,6 +1126,15 @@
     "Array"
    ],
    "title": "Shuffle the Array"
+  },
+  "single-number": {
+   "difficulty": "Easy",
+   "id": "136",
+   "tags": [
+    "Array",
+    "Bit Manipulation"
+   ],
+   "title": "Single Number"
   },
   "smallest-stable-index-ii": {
    "difficulty": "Medium",
@@ -607,6 +1145,18 @@
    ],
    "title": "Smallest Stable Index II"
   },
+  "sort-colors": {
+   "difficulty": "Medium",
+   "id": "75",
+   "tags": [
+    "Array",
+    "Two Pointers",
+    "Sorting",
+    "Quicksort",
+    "Bubble Sort"
+   ],
+   "title": "Sort Colors"
+  },
   "spiral-matrix": {
    "difficulty": "Medium",
    "id": "54",
@@ -616,6 +1166,26 @@
     "Simulation"
    ],
    "title": "Spiral Matrix"
+  },
+  "squares-of-a-sorted-array": {
+   "difficulty": "Easy",
+   "id": "977",
+   "tags": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+   ],
+   "title": "Squares of a Sorted Array"
+  },
+  "subarray-sum-equals-k": {
+   "difficulty": "Medium",
+   "id": "560",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Prefix Sum"
+   ],
+   "title": "Subarray Sum Equals K"
   },
   "subsets": {
    "difficulty": "Medium",
@@ -636,6 +1206,29 @@
     "Bit Manipulation"
    ],
    "title": "Subsets II"
+  },
+  "sudoku-solver": {
+   "difficulty": "Hard",
+   "id": "37",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Backtracking",
+    "Matrix",
+    "Algorithm X",
+    "Dancing Links"
+   ],
+   "title": "Sudoku Solver"
+  },
+  "sum-of-compatible-numbers-in-range-i": {
+   "difficulty": "Easy",
+   "id": "3954",
+   "tags": [
+    "Dynamic Programming",
+    "Bit Manipulation",
+    "Enumeration"
+   ],
+   "title": "Sum of Compatible Numbers in Range I"
   },
   "text-justification": {
    "difficulty": "Hard",
@@ -685,6 +1278,15 @@
    ],
    "title": "Trapping Rain Water"
   },
+  "two-sum": {
+   "difficulty": "Easy",
+   "id": "1",
+   "tags": [
+    "Array",
+    "Hash Table"
+   ],
+   "title": "Two Sum"
+  },
   "unique-3-digit-even-numbers": {
    "difficulty": "Easy",
    "id": "3483",
@@ -695,6 +1297,27 @@
     "Enumeration"
    ],
    "title": "Unique 3-Digit Even Numbers"
+  },
+  "valid-anagram": {
+   "difficulty": "Easy",
+   "id": "242",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Sorting"
+   ],
+   "title": "Valid Anagram"
+  },
+  "valid-binary-strings-with-cost-limit": {
+   "difficulty": "Medium",
+   "id": "3955",
+   "tags": [
+    "String",
+    "Backtracking",
+    "Bit Manipulation",
+    "Enumeration"
+   ],
+   "title": "Valid Binary Strings With Cost Limit"
   },
   "validate-binary-search-tree": {
    "difficulty": "Medium",
@@ -831,24 +1454,139 @@
   }
  ],
  "solved": {
+  "3sum": 0,
+  "4sum": 0,
+  "add-binary": 0,
+  "add-two-numbers": 0,
+  "balanced-binary-tree": 0,
+  "best-time-to-buy-and-sell-stock": 0,
+  "binary-search": 0,
+  "binary-tree-inorder-traversal": 0,
+  "binary-tree-level-order-traversal": 0,
+  "binary-tree-maximum-path-sum": 0,
+  "binary-tree-postorder-traversal": 0,
+  "binary-tree-preorder-traversal": 0,
+  "binary-tree-right-side-view": 0,
+  "burst-balloons": 0,
+  "can-place-flowers": 0,
+  "check-if-array-is-sorted-and-rotated": 0,
+  "climbing-stairs": 0,
+  "coin-change": 0,
   "combination-sum": 1798800893,
   "combination-sum-ii": 1798723768,
+  "construct-uniform-parity-array-i": 0,
+  "container-with-most-water": 0,
+  "contains-duplicate": 0,
+  "count-commas-in-range": 0,
+  "count-commas-in-range-ii": 0,
+  "count-nodes-equal-to-average-of-subtree": 0,
+  "course-schedule": 0,
   "daily-temperatures": 1798800904,
   "decode-string": 1798723780,
+  "defanging-an-ip-address": 0,
+  "diameter-of-binary-tree": 0,
+  "edit-distance": 0,
+  "find-all-anagrams-in-a-string": 0,
+  "find-first-and-last-position-of-element-in-sorted-array": 0,
   "find-minimum-in-rotated-sorted-array": 1798723794,
+  "find-numbers-with-even-number-of-digits": 0,
+  "find-peak-element": 0,
+  "find-pivot-index": 0,
+  "find-the-difference": 0,
+  "find-the-duplicate-number": 0,
+  "find-x-value-of-array-i": 0,
+  "find-x-value-of-array-ii": 0,
+  "first-unique-character-in-a-string": 0,
+  "generate-parentheses": 0,
+  "group-anagrams": 0,
   "happy-number": 1798800852,
+  "house-robber": 0,
+  "house-robber-ii": 0,
+  "image-overlap": 0,
   "implement-queue-using-stacks": 1798801047,
   "intersection-of-two-arrays": 1798800840,
   "is-subsequence": 1798801104,
   "isomorphic-strings": 1798800820,
+  "jewels-and-stones": 0,
   "jump-game": 1798801016,
+  "kids-with-the-greatest-number-of-candies": 0,
+  "koko-eating-bananas": 0,
+  "kth-largest-element-in-an-array": 0,
+  "length-of-last-word": 0,
+  "letter-combinations-of-a-phone-number": 0,
+  "linked-list-cycle": 0,
+  "longest-consecutive-sequence": 0,
+  "longest-palindromic-substring": 0,
+  "longest-substring-without-repeating-characters": 0,
+  "majority-element": 0,
+  "majority-element-ii": 0,
+  "max-consecutive-ones": 0,
   "maximal-rectangle": 1798723886,
+  "maximum-depth-of-binary-tree": 0,
+  "maximum-number-of-non-overlapping-palindrome-substrings": 0,
+  "maximum-number-of-non-overlapping-substrings": 0,
+  "maximum-score-of-non-overlapping-intervals": 0,
+  "maximum-subarray": 0,
+  "maximum-sum-of-m-non-overlapping-subarrays-i": 0,
+  "maximum-sum-of-m-non-overlapping-subarrays-ii": 0,
+  "median-of-two-sorted-arrays": 0,
+  "merge-k-sorted-lists": 0,
+  "merge-sorted-array": 0,
+  "min-stack": 0,
+  "minimum-moves-to-clean-the-classroom": 0,
+  "minimum-number-of-days-to-make-m-bouquets": 0,
   "minimum-number-of-refueling-stops": 1798723897,
+  "minimum-operations-to-reduce-x-to-zero": 0,
+  "minimum-operations-to-sort-a-string": 0,
+  "minimum-swaps-to-sort-by-digit-sum": 0,
+  "missing-number": 0,
+  "move-zeroes": 0,
+  "n-queens": 0,
+  "next-permutation": 0,
+  "number-of-good-pairs": 0,
+  "number-of-islands": 0,
+  "palindrome-number": 0,
+  "partition-equal-subset-sum": 0,
+  "plus-one": 0,
+  "power-of-two": 0,
+  "product-of-array-except-self": 0,
+  "ransom-note": 0,
+  "rectangle-overlap": 0,
+  "regular-expression-matching": 0,
+  "remove-duplicates-from-sorted-array": 0,
+  "reverse-integer": 0,
   "reverse-linked-list": 1798800954,
+  "richest-customer-wealth": 0,
+  "roman-to-integer": 0,
+  "rotate-array": 0,
+  "rotate-image": 0,
+  "rotting-oranges": 0,
+  "running-sum-of-1d-array": 0,
+  "same-tree": 0,
+  "search-insert-position": 0,
+  "set-matrix-zeroes": 0,
+  "shuffle-the-array": 0,
+  "single-number": 0,
+  "smallest-stable-index-ii": 0,
+  "sort-colors": 0,
+  "spiral-matrix": 0,
+  "squares-of-a-sorted-array": 0,
+  "subarray-sum-equals-k": 0,
+  "subsets": 0,
   "subsets-ii": 1798723758,
+  "sudoku-solver": 0,
+  "sum-of-compatible-numbers-in-range-i": 0,
   "text-justification": 1798723851,
   "time-based-key-value-store": 1798723811,
+  "top-k-frequent-elements": 0,
+  "trapping-rain-water": 0,
+  "two-sum": 0,
+  "unique-3-digit-even-numbers": 0,
+  "valid-anagram": 0,
+  "valid-binary-strings-with-cost-limit": 0,
   "validate-binary-search-tree": 1798723834,
-  "wildcard-matching": 1798723876
+  "wildcard-matching": 1798723876,
+  "word-ladder": 0,
+  "word-search": 0
  }
 }
