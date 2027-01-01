@@ -39,6 +39,20 @@ class SessionError(Exception):
     pass
 
 
+def clean_session(raw):
+    """Accept the bare cookie value, "LEETCODE_SESSION=value", or a whole cookie
+    row copied from Chrome DevTools (name, value, domain, expiry... separated by tabs)."""
+    m = re.search(r"eyJ[\w-]+\.[\w-]+\.[\w-]+", raw)
+    return m.group(0) if m else raw.strip()
+
+
+def clean_csrf(raw):
+    """Same for csrftoken, whose value is plain letters and digits."""
+    raw = re.sub(r"^\s*csrftoken\s*[=\s]\s*", "", raw)
+    m = re.match(r"[A-Za-z0-9]+", raw.strip())
+    return m.group(0) if m else raw.strip()
+
+
 def make_gql(session, csrf):
     cookie = f"LEETCODE_SESSION={session}" + (f"; csrftoken={csrf}" if csrf else "")
     headers = {
@@ -132,11 +146,11 @@ def existing_folders():
 
 
 def main():
-    session = os.environ.get("LEETCODE_SESSION", "").strip()
+    session = clean_session(os.environ.get("LEETCODE_SESSION", ""))
     if not session:
         print("LEETCODE_SESSION is not set; skipping the solution sync.")
         return
-    gql = make_gql(session, os.environ.get("LEETCODE_CSRF_TOKEN", "").strip())
+    gql = make_gql(session, clean_csrf(os.environ.get("LEETCODE_CSRF_TOKEN", "")))
 
     try:
         solved = solved_problems(gql)
