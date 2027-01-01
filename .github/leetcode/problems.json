@@ -1,0 +1,854 @@
+{
+ "problems": {
+  "add-binary": {
+   "difficulty": "Medium",
+   "id": "67",
+   "tags": [
+    "Math",
+    "String",
+    "Bit Manipulation",
+    "Simulation"
+   ],
+   "title": "Add Binary"
+  },
+  "burst-balloons": {
+   "difficulty": "Hard",
+   "id": "312",
+   "tags": [
+    "Array",
+    "Dynamic Programming"
+   ],
+   "title": "Burst Balloons"
+  },
+  "climbing-stairs": {
+   "difficulty": "Easy",
+   "id": "70",
+   "tags": [
+    "Math",
+    "Dynamic Programming",
+    "Memoization"
+   ],
+   "title": "Climbing Stairs"
+  },
+  "coin-change": {
+   "difficulty": "Medium",
+   "id": "322",
+   "tags": [
+    "Array",
+    "Dynamic Programming",
+    "Breadth-First Search",
+    "Knapsack Problem",
+    "Complete Knapsack"
+   ],
+   "title": "Coin Change"
+  },
+  "combination-sum": {
+   "difficulty": "Medium",
+   "id": "39",
+   "tags": [
+    "Array",
+    "Backtracking"
+   ],
+   "title": "Combination Sum"
+  },
+  "combination-sum-ii": {
+   "difficulty": "Medium",
+   "id": "40",
+   "tags": [
+    "Array",
+    "Backtracking"
+   ],
+   "title": "Combination Sum II"
+  },
+  "container-with-most-water": {
+   "difficulty": "Medium",
+   "id": "11",
+   "tags": [
+    "Array",
+    "Two Pointers",
+    "Greedy"
+   ],
+   "title": "Container With Most Water"
+  },
+  "contains-duplicate": {
+   "difficulty": "Easy",
+   "id": "217",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Sorting"
+   ],
+   "title": "Contains Duplicate"
+  },
+  "count-commas-in-range-ii": {
+   "difficulty": "Medium",
+   "id": "3871",
+   "tags": [
+    "Math"
+   ],
+   "title": "Count Commas in Range II"
+  },
+  "count-nodes-equal-to-average-of-subtree": {
+   "difficulty": "Medium",
+   "id": "2265",
+   "tags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+   ],
+   "title": "Count Nodes Equal to Average of Subtree"
+  },
+  "course-schedule": {
+   "difficulty": "Medium",
+   "id": "207",
+   "tags": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort",
+    "Directed Acyclic Graph"
+   ],
+   "title": "Course Schedule"
+  },
+  "daily-temperatures": {
+   "difficulty": "Medium",
+   "id": "739",
+   "tags": [
+    "Array",
+    "Stack",
+    "Monotonic Stack"
+   ],
+   "title": "Daily Temperatures"
+  },
+  "decode-string": {
+   "difficulty": "Medium",
+   "id": "394",
+   "tags": [
+    "String",
+    "Stack",
+    "Recursion"
+   ],
+   "title": "Decode String"
+  },
+  "edit-distance": {
+   "difficulty": "Medium",
+   "id": "72",
+   "tags": [
+    "String",
+    "Dynamic Programming"
+   ],
+   "title": "Edit Distance"
+  },
+  "find-minimum-in-rotated-sorted-array": {
+   "difficulty": "Medium",
+   "id": "153",
+   "tags": [
+    "Array",
+    "Binary Search"
+   ],
+   "title": "Find Minimum in Rotated Sorted Array"
+  },
+  "find-peak-element": {
+   "difficulty": "Medium",
+   "id": "162",
+   "tags": [
+    "Array",
+    "Binary Search"
+   ],
+   "title": "Find Peak Element"
+  },
+  "find-pivot-index": {
+   "difficulty": "Easy",
+   "id": "724",
+   "tags": [
+    "Array",
+    "Prefix Sum"
+   ],
+   "title": "Find Pivot Index"
+  },
+  "find-the-duplicate-number": {
+   "difficulty": "Medium",
+   "id": "287",
+   "tags": [
+    "Array",
+    "Two Pointers",
+    "Binary Search",
+    "Bit Manipulation",
+    "Pigeonhole Principle",
+    "Floyd's Cycle Finding Algorithm"
+   ],
+   "title": "Find the Duplicate Number"
+  },
+  "find-x-value-of-array-i": {
+   "difficulty": "Medium",
+   "id": "3524",
+   "tags": [
+    "Array",
+    "Math",
+    "Dynamic Programming"
+   ],
+   "title": "Find X Value of Array I"
+  },
+  "find-x-value-of-array-ii": {
+   "difficulty": "Hard",
+   "id": "3525",
+   "tags": [
+    "Array",
+    "Math",
+    "Segment Tree"
+   ],
+   "title": "Find X Value of Array II"
+  },
+  "first-unique-character-in-a-string": {
+   "difficulty": "Easy",
+   "id": "387",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Queue",
+    "Counting"
+   ],
+   "title": "First Unique Character in a String"
+  },
+  "generate-parentheses": {
+   "difficulty": "Medium",
+   "id": "22",
+   "tags": [
+    "String",
+    "Dynamic Programming",
+    "Backtracking",
+    "Bracket Sequences"
+   ],
+   "title": "Generate Parentheses"
+  },
+  "group-anagrams": {
+   "difficulty": "Medium",
+   "id": "49",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Sorting"
+   ],
+   "title": "Group Anagrams"
+  },
+  "happy-number": {
+   "difficulty": "Easy",
+   "id": "202",
+   "tags": [
+    "Hash Table",
+    "Math",
+    "Two Pointers",
+    "Floyd's Cycle Finding Algorithm"
+   ],
+   "title": "Happy Number"
+  },
+  "house-robber": {
+   "difficulty": "Medium",
+   "id": "198",
+   "tags": [
+    "Array",
+    "Dynamic Programming"
+   ],
+   "title": "House Robber"
+  },
+  "house-robber-ii": {
+   "difficulty": "Medium",
+   "id": "213",
+   "tags": [
+    "Array",
+    "Dynamic Programming"
+   ],
+   "title": "House Robber II"
+  },
+  "image-overlap": {
+   "difficulty": "Medium",
+   "id": "835",
+   "tags": [
+    "Array",
+    "Matrix"
+   ],
+   "title": "Image Overlap"
+  },
+  "implement-queue-using-stacks": {
+   "difficulty": "Easy",
+   "id": "232",
+   "tags": [
+    "Stack",
+    "Design",
+    "Queue"
+   ],
+   "title": "Implement Queue using Stacks"
+  },
+  "intersection-of-two-arrays": {
+   "difficulty": "Easy",
+   "id": "349",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Two Pointers",
+    "Binary Search",
+    "Sorting"
+   ],
+   "title": "Intersection of Two Arrays"
+  },
+  "is-subsequence": {
+   "difficulty": "Easy",
+   "id": "392",
+   "tags": [
+    "Two Pointers",
+    "String",
+    "Dynamic Programming"
+   ],
+   "title": "Is Subsequence"
+  },
+  "isomorphic-strings": {
+   "difficulty": "Easy",
+   "id": "205",
+   "tags": [
+    "Hash Table",
+    "String"
+   ],
+   "title": "Isomorphic Strings"
+  },
+  "jump-game": {
+   "difficulty": "Medium",
+   "id": "55",
+   "tags": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy"
+   ],
+   "title": "Jump Game"
+  },
+  "kids-with-the-greatest-number-of-candies": {
+   "difficulty": "Easy",
+   "id": "1431",
+   "tags": [
+    "Array"
+   ],
+   "title": "Kids With the Greatest Number of Candies"
+  },
+  "length-of-last-word": {
+   "difficulty": "Easy",
+   "id": "58",
+   "tags": [
+    "String"
+   ],
+   "title": "Length of Last Word"
+  },
+  "letter-combinations-of-a-phone-number": {
+   "difficulty": "Medium",
+   "id": "17",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Backtracking"
+   ],
+   "title": "Letter Combinations of a Phone Number"
+  },
+  "longest-palindromic-substring": {
+   "difficulty": "Medium",
+   "id": "5",
+   "tags": [
+    "Two Pointers",
+    "String",
+    "Dynamic Programming",
+    "Manacher"
+   ],
+   "title": "Longest Palindromic Substring"
+  },
+  "longest-substring-without-repeating-characters": {
+   "difficulty": "Medium",
+   "id": "3",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+   ],
+   "title": "Longest Substring Without Repeating Characters"
+  },
+  "maximal-rectangle": {
+   "difficulty": "Hard",
+   "id": "85",
+   "tags": [
+    "Array",
+    "Dynamic Programming",
+    "Stack",
+    "Matrix",
+    "Monotonic Stack"
+   ],
+   "title": "Maximal Rectangle"
+  },
+  "maximum-number-of-non-overlapping-substrings": {
+   "difficulty": "Hard",
+   "id": "1520",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Greedy",
+    "Sorting"
+   ],
+   "title": "Maximum Number of Non-Overlapping Substrings"
+  },
+  "maximum-score-of-non-overlapping-intervals": {
+   "difficulty": "Hard",
+   "id": "3414",
+   "tags": [
+    "Array",
+    "Binary Search",
+    "Dynamic Programming",
+    "Sorting"
+   ],
+   "title": "Maximum Score of Non-overlapping Intervals"
+  },
+  "maximum-subarray": {
+   "difficulty": "Medium",
+   "id": "53",
+   "tags": [
+    "Array",
+    "Divide and Conquer",
+    "Dynamic Programming"
+   ],
+   "title": "Maximum Subarray"
+  },
+  "merge-k-sorted-lists": {
+   "difficulty": "Hard",
+   "id": "23",
+   "tags": [
+    "Linked List",
+    "Divide and Conquer",
+    "Heap (Priority Queue)",
+    "Merge Sort",
+    "Tournament Sort"
+   ],
+   "title": "Merge k Sorted Lists"
+  },
+  "merge-sorted-array": {
+   "difficulty": "Easy",
+   "id": "88",
+   "tags": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+   ],
+   "title": "Merge Sorted Array"
+  },
+  "min-stack": {
+   "difficulty": "Medium",
+   "id": "155",
+   "tags": [
+    "Stack",
+    "Design"
+   ],
+   "title": "Min Stack"
+  },
+  "minimum-moves-to-clean-the-classroom": {
+   "difficulty": "Medium",
+   "id": "3568",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Bit Manipulation",
+    "Breadth-First Search",
+    "Matrix"
+   ],
+   "title": "Minimum Moves to Clean the Classroom"
+  },
+  "minimum-number-of-refueling-stops": {
+   "difficulty": "Hard",
+   "id": "871",
+   "tags": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy",
+    "Heap (Priority Queue)"
+   ],
+   "title": "Minimum Number of Refueling Stops"
+  },
+  "minimum-operations-to-reduce-x-to-zero": {
+   "difficulty": "Medium",
+   "id": "1658",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Binary Search",
+    "Sliding Window",
+    "Prefix Sum"
+   ],
+   "title": "Minimum Operations to Reduce X to Zero"
+  },
+  "minimum-operations-to-sort-a-string": {
+   "difficulty": "Medium",
+   "id": "3863",
+   "tags": [
+    "String"
+   ],
+   "title": "Minimum Operations to Sort a String"
+  },
+  "minimum-swaps-to-sort-by-digit-sum": {
+   "difficulty": "Medium",
+   "id": "3551",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Sorting"
+   ],
+   "title": "Minimum Swaps to Sort by Digit Sum"
+  },
+  "partition-equal-subset-sum": {
+   "difficulty": "Medium",
+   "id": "416",
+   "tags": [
+    "Array",
+    "Dynamic Programming",
+    "Knapsack Problem",
+    "0-1 Knapsack"
+   ],
+   "title": "Partition Equal Subset Sum"
+  },
+  "plus-one": {
+   "difficulty": "Easy",
+   "id": "66",
+   "tags": [
+    "Array",
+    "Math"
+   ],
+   "title": "Plus One"
+  },
+  "power-of-two": {
+   "difficulty": "Easy",
+   "id": "231",
+   "tags": [
+    "Math",
+    "Bit Manipulation",
+    "Recursion"
+   ],
+   "title": "Power of Two"
+  },
+  "product-of-array-except-self": {
+   "difficulty": "Medium",
+   "id": "238",
+   "tags": [
+    "Array",
+    "Prefix Sum"
+   ],
+   "title": "Product of Array Except Self"
+  },
+  "ransom-note": {
+   "difficulty": "Easy",
+   "id": "383",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Counting"
+   ],
+   "title": "Ransom Note"
+  },
+  "rectangle-overlap": {
+   "difficulty": "Easy",
+   "id": "836",
+   "tags": [
+    "Math",
+    "Geometry"
+   ],
+   "title": "Rectangle Overlap"
+  },
+  "regular-expression-matching": {
+   "difficulty": "Hard",
+   "id": "10",
+   "tags": [
+    "String",
+    "Dynamic Programming",
+    "Recursion"
+   ],
+   "title": "Regular Expression Matching"
+  },
+  "reverse-integer": {
+   "difficulty": "Medium",
+   "id": "7",
+   "tags": [
+    "Math"
+   ],
+   "title": "Reverse Integer"
+  },
+  "reverse-linked-list": {
+   "difficulty": "Easy",
+   "id": "206",
+   "tags": [
+    "Linked List",
+    "Recursion"
+   ],
+   "title": "Reverse Linked List"
+  },
+  "richest-customer-wealth": {
+   "difficulty": "Easy",
+   "id": "1672",
+   "tags": [
+    "Array",
+    "Matrix"
+   ],
+   "title": "Richest Customer Wealth"
+  },
+  "shuffle-the-array": {
+   "difficulty": "Easy",
+   "id": "1470",
+   "tags": [
+    "Array"
+   ],
+   "title": "Shuffle the Array"
+  },
+  "smallest-stable-index-ii": {
+   "difficulty": "Medium",
+   "id": "3904",
+   "tags": [
+    "Array",
+    "Prefix Sum"
+   ],
+   "title": "Smallest Stable Index II"
+  },
+  "spiral-matrix": {
+   "difficulty": "Medium",
+   "id": "54",
+   "tags": [
+    "Array",
+    "Matrix",
+    "Simulation"
+   ],
+   "title": "Spiral Matrix"
+  },
+  "subsets": {
+   "difficulty": "Medium",
+   "id": "78",
+   "tags": [
+    "Array",
+    "Backtracking",
+    "Bit Manipulation"
+   ],
+   "title": "Subsets"
+  },
+  "subsets-ii": {
+   "difficulty": "Medium",
+   "id": "90",
+   "tags": [
+    "Array",
+    "Backtracking",
+    "Bit Manipulation"
+   ],
+   "title": "Subsets II"
+  },
+  "text-justification": {
+   "difficulty": "Hard",
+   "id": "68",
+   "tags": [
+    "Array",
+    "String",
+    "Simulation"
+   ],
+   "title": "Text Justification"
+  },
+  "time-based-key-value-store": {
+   "difficulty": "Medium",
+   "id": "981",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Binary Search",
+    "Design"
+   ],
+   "title": "Time Based Key-Value Store"
+  },
+  "top-k-frequent-elements": {
+   "difficulty": "Medium",
+   "id": "347",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting",
+    "Quickselect"
+   ],
+   "title": "Top K Frequent Elements"
+  },
+  "trapping-rain-water": {
+   "difficulty": "Hard",
+   "id": "42",
+   "tags": [
+    "Array",
+    "Two Pointers",
+    "Dynamic Programming",
+    "Stack",
+    "Monotonic Stack"
+   ],
+   "title": "Trapping Rain Water"
+  },
+  "unique-3-digit-even-numbers": {
+   "difficulty": "Easy",
+   "id": "3483",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Recursion",
+    "Enumeration"
+   ],
+   "title": "Unique 3-Digit Even Numbers"
+  },
+  "validate-binary-search-tree": {
+   "difficulty": "Medium",
+   "id": "98",
+   "tags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Search Tree",
+    "Binary Tree"
+   ],
+   "title": "Validate Binary Search Tree"
+  },
+  "wildcard-matching": {
+   "difficulty": "Hard",
+   "id": "44",
+   "tags": [
+    "String",
+    "Dynamic Programming",
+    "Greedy",
+    "Recursion"
+   ],
+   "title": "Wildcard Matching"
+  },
+  "word-ladder": {
+   "difficulty": "Hard",
+   "id": "127",
+   "tags": [
+    "Hash Table",
+    "String",
+    "Breadth-First Search",
+    "Bidirectional Search"
+   ],
+   "title": "Word Ladder"
+  },
+  "word-search": {
+   "difficulty": "Medium",
+   "id": "79",
+   "tags": [
+    "Array",
+    "String",
+    "Backtracking",
+    "Depth-First Search",
+    "Matrix"
+   ],
+   "title": "Word Search"
+  }
+ },
+ "profile": {
+  "All": 134,
+  "Easy": 53,
+  "Hard": 19,
+  "Medium": 62
+ },
+ "recent": [
+  {
+   "slug": "implement-queue-using-stacks",
+   "timestamp": 1798801111
+  },
+  {
+   "slug": "is-subsequence",
+   "timestamp": 1798801104
+  },
+  {
+   "slug": "implement-queue-using-stacks",
+   "timestamp": 1798801047
+  },
+  {
+   "slug": "jump-game",
+   "timestamp": 1798801016
+  },
+  {
+   "slug": "reverse-linked-list",
+   "timestamp": 1798800954
+  },
+  {
+   "slug": "daily-temperatures",
+   "timestamp": 1798800904
+  },
+  {
+   "slug": "combination-sum",
+   "timestamp": 1798800893
+  },
+  {
+   "slug": "happy-number",
+   "timestamp": 1798800852
+  },
+  {
+   "slug": "intersection-of-two-arrays",
+   "timestamp": 1798800840
+  },
+  {
+   "slug": "isomorphic-strings",
+   "timestamp": 1798800820
+  },
+  {
+   "slug": "minimum-number-of-refueling-stops",
+   "timestamp": 1798723897
+  },
+  {
+   "slug": "maximal-rectangle",
+   "timestamp": 1798723886
+  },
+  {
+   "slug": "wildcard-matching",
+   "timestamp": 1798723876
+  },
+  {
+   "slug": "text-justification",
+   "timestamp": 1798723851
+  },
+  {
+   "slug": "validate-binary-search-tree",
+   "timestamp": 1798723834
+  },
+  {
+   "slug": "time-based-key-value-store",
+   "timestamp": 1798723811
+  },
+  {
+   "slug": "find-minimum-in-rotated-sorted-array",
+   "timestamp": 1798723794
+  },
+  {
+   "slug": "decode-string",
+   "timestamp": 1798723780
+  },
+  {
+   "slug": "combination-sum-ii",
+   "timestamp": 1798723768
+  },
+  {
+   "slug": "subsets-ii",
+   "timestamp": 1798723758
+  }
+ ],
+ "solved": {
+  "combination-sum": 1798800893,
+  "combination-sum-ii": 1798723768,
+  "daily-temperatures": 1798800904,
+  "decode-string": 1798723780,
+  "find-minimum-in-rotated-sorted-array": 1798723794,
+  "happy-number": 1798800852,
+  "implement-queue-using-stacks": 1798801047,
+  "intersection-of-two-arrays": 1798800840,
+  "is-subsequence": 1798801104,
+  "isomorphic-strings": 1798800820,
+  "jump-game": 1798801016,
+  "maximal-rectangle": 1798723886,
+  "minimum-number-of-refueling-stops": 1798723897,
+  "reverse-linked-list": 1798800954,
+  "subsets-ii": 1798723758,
+  "text-justification": 1798723851,
+  "time-based-key-value-store": 1798723811,
+  "validate-binary-search-tree": 1798723834,
+  "wildcard-matching": 1798723876
+ }
+}
