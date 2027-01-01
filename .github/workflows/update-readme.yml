@@ -17,23 +17,44 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
+    env:
+      # Optional. With my LeetCode login cookie saved as repo secrets, missing
+      # solutions are pulled straight from LeetCode. Without them this is skipped.
+      LEETCODE_SESSION: ${{ secrets.LEETCODE_SESSION }}
+      LEETCODE_CSRF_TOKEN: ${{ secrets.LEETCODE_CSRF_TOKEN }}
     steps:
       - uses: actions/checkout@v7
+
+      - name: Pull missing solutions from LeetCode
+        if: env.LEETCODE_SESSION != ''
+        run: python3 .github/scripts/sync_solutions.py
 
       - name: Rebuild the problem list
         run: python3 .github/scripts/update_readme.py
 
       - name: Commit if anything changed
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Solutions pulled from LeetCode are my code, so they're committed under my name.
+          git add -A -- . ':(exclude)README.md' ':(exclude).github'
+          if ! git diff --cached --quiet; then
+            n=$(git diff --cached --name-only | grep -vc '/README\.md$' || true)
+            git commit -q --author="PrinceTomar1 <208066677+PrinceTomar1@users.noreply.github.com>" \
+              -m "Add $n solutions from my LeetCode submissions"
+          fi
+
           git add README.md .github/leetcode/problems.json
-          if git diff --cached --quiet; then
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Update problem list in README"
+          fi
+
+          if [ "$(git rev-list --count origin/main..HEAD)" = "0" ]; then
             echo "Nothing to commit"
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update problem list in README"
           # LeetSync may push while this runs; rebase onto it and retry.
           for attempt in 1 2 3 4 5; do
             git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0

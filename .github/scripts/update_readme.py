@@ -31,7 +31,7 @@ LANGS = {
     "c": "C", "cpp": "C++", "cs": "C#", "dart": "Dart", "go": "Go", "java": "Java",
     "js": "JavaScript", "kt": "Kotlin", "php": "PHP", "py": "Python", "rb": "Ruby",
     "rs": "Rust", "scala": "Scala", "sh": "Bash", "sql": "SQL", "swift": "Swift",
-    "ts": "TypeScript",
+    "ts": "TypeScript", "rkt": "Racket", "erl": "Erlang", "ex": "Elixir",
 }
 ORDER = {"Easy": 0, "Medium": 1, "Hard": 2}
 
@@ -76,6 +76,7 @@ def fetch_question(slug):
     )["question"]
     if not q:
         raise RuntimeError("no such problem")
+    time.sleep(0.3)  # be gentle when fetching many new problems at once
     return {
         "id": q["questionFrontendId"],
         "title": q["title"],
@@ -135,15 +136,22 @@ def render(rows, repo, data):
     profile_url = f"https://leetcode.com/u/{USERNAME}/"
 
     out = [START, ""]
-    out.append(f"**{total} problems** · {counts['Easy']} Easy · {counts['Medium']} Medium · {counts['Hard']} Hard")
-    out.append("")
-    line = []
-    if with_code < total:
-        line.append(f"My code for {with_code} of them is in this repo.")
     if profile.get("All"):
-        line.append(f"In total I've solved {profile['All']} problems on [LeetCode]({profile_url}).")
-    if line:
-        out += [" ".join(line), ""]
+        # Headline is my real LeetCode total, which can be ahead of what's synced here.
+        out.append(
+            f"**{profile['All']} problems solved on [LeetCode]({profile_url})** · "
+            f"{profile.get('Easy', 0)} Easy · {profile.get('Medium', 0)} Medium · {profile.get('Hard', 0)} Hard"
+        )
+        out.append("")
+        if total < profile["All"]:
+            out += [f"{total} of them are listed below so far, {with_code} with code in this repo.", ""]
+        elif with_code < total:
+            out += [f"My code for {with_code} of them is in this repo.", ""]
+    else:
+        out.append(f"**{total} problems** · {counts['Easy']} Easy · {counts['Medium']} Medium · {counts['Hard']} Hard")
+        out.append("")
+        if with_code < total:
+            out += [f"My code for {with_code} of them is in this repo.", ""]
 
     meta = data["problems"]
     recent, seen = [], set()
@@ -172,7 +180,7 @@ def render(rows, repo, data):
     out += [
         "",
         "<sub>This list updates itself. A GitHub Action rebuilds it whenever a solution is pushed, "
-        "and every 15 minutes it checks my LeetCode profile for newly solved problems. "
+        "and every 15 minutes it checks LeetCode for problems I've solved since. "
         "Problems marked — are solved on LeetCode but their code isn't in the repo yet.</sub>",
         "",
         END,

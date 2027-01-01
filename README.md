@@ -6,9 +6,9 @@ The problems I come back to most involve dynamic programming (House Robber, Coin
 
 <!-- leetcode:start -->
 
-**73 problems** · 20 Easy · 41 Medium · 12 Hard
+**134 problems solved on [LeetCode](https://leetcode.com/u/PrinceTomar1/)** · 53 Easy · 62 Medium · 19 Hard
 
-My code for 54 of them is in this repo. In total I've solved 134 problems on [LeetCode](https://leetcode.com/u/PrinceTomar1/).
+73 of them are listed below so far, 54 with code in this repo.
 
 ### Recently solved
 
@@ -96,6 +96,6 @@ My code for 54 of them is in this repo. In total I've solved 134 problems on [Le
 | 3871 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | Medium | — |
 | 3904 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii/) | Medium | [C++](4285-smallest-stable-index-ii/smallest-stable-index-ii.cpp) |
 
-<sub>This list updates itself. A GitHub Action rebuilds it whenever a solution is pushed, and every 15 minutes it checks my LeetCode profile for newly solved problems. Problems marked — are solved on LeetCode but their code isn't in the repo yet.</sub>
+<sub>This list updates itself. A GitHub Action rebuilds it whenever a solution is pushed, and every 15 minutes it checks LeetCode for problems I've solved since. Problems marked — are solved on LeetCode but their code isn't in the repo yet.</sub>
 
 <!-- leetcode:end -->
